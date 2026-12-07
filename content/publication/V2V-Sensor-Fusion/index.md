@@ -6,12 +6,12 @@ authors:
   - Jacob Veselsky
   - admin
   - Isaac Ahlgren
-  - George K. Thriuvathukal
+  - George K. Thiruvathukal
   - Neil Klingensmith 
   - Abhinav Goel
   - Wenxin Jiang
-  - James C Davis
-  - Kyuin Lee 
+  - James C. Davis
+  - Kyuin Lee
   - Younghyun Kim
 publication: DI-CPS 2022
 abstract:

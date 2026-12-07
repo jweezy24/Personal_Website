@@ -11,8 +11,8 @@ authors:
   - Maggie Bartig
   - Kassem Fawaz
   - Suman Banerjee
-author_notes: []
-publication: Symposium on Security and Privacy 2024
+author_notes: ["Equal contribution", "Equal contribution"]
+publication: IEEE Symposium on Security and Privacy (S&P) 2024
 url_dataset: ""
 url_project: ""
 publication_short: ""

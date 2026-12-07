@@ -1,22 +1,22 @@
 ---
 abstract:
 slides: ""
-url_pdf: "NA"
+url_pdf: "https://doi.org/10.1145/3745756.3809232"
 publication_types:
   - "3"
 authors:
   - Leo Cao
-  - Admin
+  - admin
   - Kassem Fawaz
 author_notes: []
-publication: ACM Mobisys 2026
+publication: ACM MobiSys 2026
 url_dataset: ""
 url_project: ""
 publication_short: ""
 url_source: ""
 url_video: ""
 title: "Analysis of Always-Listening Services on Android"
-doi: ""
+doi: "10.1145/3745756.3809232"
 featured: true
 tags: []
 projects:

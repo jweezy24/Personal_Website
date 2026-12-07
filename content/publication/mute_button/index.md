@@ -5,13 +5,13 @@ url_pdf: "https://taurunum.in.rs/public/pdf/vca_mute.pdf"
 publication_types:
   - "3"
 authors:
-  - admin
   - Yucheng Yang
+  - admin
   - George K. Thiruvathukal
   - Neil Klingensmith
   - Kassem Fawaz
-author_notes: []
-publication: PoPets 2022
+author_notes: ["Equal contribution", "Equal contribution"]
+publication: PoPETs 2022
 summary:
 url_dataset: ""
 url_project: ""

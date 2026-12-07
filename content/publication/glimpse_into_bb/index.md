@@ -9,7 +9,7 @@ authors:
   - Jingjie Li
   - Kassem Fawaz
 author_notes: []
-publication: Communitcations of ACM (CACM)
+publication: Communications of the ACM (CACM)
 url_dataset: ""
 url_project: ""
 publication_short: ""

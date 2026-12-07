@@ -2,14 +2,13 @@
 title: Jack West
 role: PhD Student
 avatar_filename: avatar.jpg
-bio: I've been doing research all over the place before I landed on privacy. I have worked with cryptography, randomness, and fog computing while at Loyola. I have since migrated to privacy work which is now my main interest.
+bio: I study privacy and security on Android, with a focus on the machine learning models that popular apps run on your phone.
 interests:
-  - User Privacy
-  - Security
-  - Operating Systems Security
+  - Android Privacy and Security
+  - On-Device Machine Learning
   - Reverse Engineering
-  - Dynamic Injection
-  - Computer Vision
+  - LLM Agents for Reverse Engineering
+  - User Privacy
 social: 
   - icon: envelope
     icon_pack: fas
@@ -30,7 +29,7 @@ education:
   courses:
     - course: PhD in Computer Sciences
       institution: University of Wisconsin-Madison
-      year: 2022 - Present
+      year: 2022 - Present (expected 2028)
     - course: MS in Computer Science 
       institution: Loyola University Chicago
       year: 2020 - 2022
@@ -44,7 +43,9 @@ email: ""
 superuser: true
 highlight_name: true
 ---
-Currently pursuing my Ph.D. in Computer Science at the University of Wisconsin-Madison, my research delves deep into the nuances of operating system privacy and security, user privacy, and computer vision. I am privileged to be advised by Professors [Suman Banerjee](https://pages.cs.wisc.edu/~suman/) and [Kassem Fawaz](https://kassemfawaz.com/), and I am a member of the cutting-edge [WI-PI Lab](https://wiscprivacy.com/) performing bias and privacy research on machine learning algorithms.
+I am a Ph.D. student in Computer Science at the University of Wisconsin-Madison, advised by Professors [Kassem Fawaz](https://kassemfawaz.com/) and [Suman Banerjee](https://pages.cs.wisc.edu/~suman/), and a member of the [WI-PI Lab](https://wiscprivacy.com/). I study privacy and security on Android. I reverse engineer popular apps to find out what the machine learning models inside them do with your photos, microphone, and sensors, and I study how people react when they find out. My work has appeared at IEEE S&P, CHI, MobiSys, and PoPETs, and has been covered by outlets including Computerworld and Yahoo News.
+
+Outside the lab, I volunteer with the Madison Tech Clinic, helping survivors of technology-enabled abuse.
 
 I first studied at Loyola University Chicago, where I completed both my undergraduate and master's degrees. I have a solid foundation in mathematics, with an emphasis on algebraic topics such as group theory, Galois theory, and topology. Although these mathematical fields were fascinating, my focus has always been computer science. 
 

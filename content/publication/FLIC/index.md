@@ -8,7 +8,7 @@ authors:
   - admin
   - Neil Klingensmith
   - George K. Thiruvathukal
-author_notes: ["featured"]
+author_notes: []
 publication: ICFC 2020
 url_dataset: ""
 url_project: ""

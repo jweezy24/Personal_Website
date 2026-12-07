@@ -8,6 +8,7 @@ authors:
   - Kyuin Lee
   - Yucheng Yang
   - Omkar Prabhune
+  - Aishwarya Lekshmi Chithra
   - admin
   - Kassem Fawaz
   - Neil Klingensmith

@@ -8,10 +8,10 @@ authors:
   - Isaac Ahlgren
   - admin
   - Kyuin Lee
-  - George K. Thiruvathikal
+  - George K. Thiruvathukal
   - Neil Klingensmith
 author_notes: []
-publication: Arxiv
+publication: arXiv
 summary:
 url_dataset: ""
 url_project: ""

@@ -9,7 +9,7 @@ authors:
   - Kyuin Lee
   - Suman Banerjee
   - Younghyun Kim
-  - George K. Thriuvathukal
+  - George K. Thiruvathukal
   - Neil Klingensmith
 author_notes: []
 publication: IPSN 2021
